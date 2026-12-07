@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:08:03.480Z",
+  "generated_at": "2026-12-07T07:36:12.292Z",
   "items": {
     "problem:42": {
       "kind": "problem",
@@ -2419,6 +2419,17 @@
       "last_pushed_at": "2026-11-29T11:08:02.560Z",
       "language": "python",
       "lines": 49
+    },
+    "math:682": {
+      "kind": "math",
+      "id": "682",
+      "title": "Scaling Efficiency Across N GPUs",
+      "difficulty": "medium",
+      "category": "ML Compilers",
+      "url": "https://www.deep-ml.com/math-problems/682",
+      "path": "math/0682-scaling-efficiency-across-n-gpus",
+      "first_solved_at": "2026-12-07T07:36:10.458Z",
+      "last_pushed_at": "2026-12-07T07:36:10.458Z"
     }
   }
 }
