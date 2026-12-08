@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:36:12.292Z",
+  "generated_at": "2026-12-08T08:17:50.347Z",
   "items": {
     "problem:42": {
       "kind": "problem",
@@ -2430,6 +2430,19 @@
       "path": "math/0682-scaling-efficiency-across-n-gpus",
       "first_solved_at": "2026-12-07T07:36:10.458Z",
       "last_pushed_at": "2026-12-07T07:36:10.458Z"
+    },
+    "intuition:yes-or-no": {
+      "kind": "intuition",
+      "id": "yes-or-no",
+      "title": "Yes or no chances",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/yes-or-no",
+      "path": "intuition/yes-or-no-yes-or-no-chances",
+      "first_solved_at": "2026-12-08T08:17:50.458Z",
+      "last_pushed_at": "2026-12-08T08:17:50.458Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
