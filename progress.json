@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:34:49.261Z",
+  "generated_at": "2026-12-11T12:27:44.480Z",
   "items": {
     "problem:42": {
       "kind": "problem",
@@ -2456,6 +2456,17 @@
       "last_pushed_at": "2026-12-10T07:34:47.550Z",
       "language": "python",
       "lines": 74
+    },
+    "math:575": {
+      "kind": "math",
+      "id": "575",
+      "title": "Optical Flow: Brightness Constancy, the Aperture Problem and the Lucas-Kanade Equations",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/math-problems/575",
+      "path": "math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations",
+      "first_solved_at": "2026-12-11T12:27:42.123Z",
+      "last_pushed_at": "2026-12-11T12:27:42.123Z"
     }
   }
 }
