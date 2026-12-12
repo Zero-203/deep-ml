@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**191** solved · 174 problems · 8 labs · 8 math · 1 intuition
+**192** solved · 174 problems · 8 labs · 8 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -218,6 +218,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-08 | [solution](intuition/yes-or-no-yes-or-no-chances) |
+| [Zoom in](https://www.deep-ml.com/intuition/zoom-in) | easy | 2026-12-12 | [solution](intuition/zoom-in-zoom-in) |
 
 ---
 
