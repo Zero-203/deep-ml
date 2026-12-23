@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**195** solved · 174 problems · 9 labs · 9 math · 3 intuition
+**196** solved · 174 problems · 9 labs · 10 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -206,6 +206,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-09-29 | [solution](math/0030-ml-workflow-basics) |
+| [Bayes Factor for a Fair Coin and the Bayesian Occam's Razor](https://www.deep-ml.com/math-problems/395) | medium | 2026-12-23 | [solution](math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor) |
 | [Gram–Schmidt and Orthonormal Bases](https://www.deep-ml.com/math-problems/47) | medium | 2026-09-21 | [solution](math/0047-gram-schmidt-and-orthonormal-bases) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-09-30 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [Optical Flow: Brightness Constancy, the Aperture Problem and the Lucas-Kanade Equations](https://www.deep-ml.com/math-problems/575) | medium | 2026-12-11 | [solution](math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations) |
