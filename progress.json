@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:20:54.044Z",
+  "generated_at": "2026-12-24T06:36:48.669Z",
   "items": {
     "problem:42": {
       "kind": "problem",
@@ -2528,6 +2528,19 @@
       "path": "math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor",
       "first_solved_at": "2026-12-23T12:20:52.191Z",
       "last_pushed_at": "2026-12-23T12:20:52.191Z"
+    },
+    "intuition:ask-the-wrong-crowd": {
+      "kind": "intuition",
+      "id": "ask-the-wrong-crowd",
+      "title": "Ask the wrong crowd",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/ask-the-wrong-crowd",
+      "path": "intuition/ask-the-wrong-crowd-ask-the-wrong-crowd",
+      "first_solved_at": "2026-12-24T06:36:45.990Z",
+      "last_pushed_at": "2026-12-24T06:36:45.990Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
