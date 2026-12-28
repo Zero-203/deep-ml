@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:35:24.997Z",
+  "generated_at": "2026-12-28T15:31:52.807Z",
   "items": {
     "problem:42": {
       "kind": "problem",
@@ -2554,6 +2554,19 @@
       "last_pushed_at": "2026-12-26T05:35:21.212Z",
       "language": "python",
       "lines": 23
+    },
+    "intuition:at-least-one-right": {
+      "kind": "intuition",
+      "id": "at-least-one-right",
+      "title": "At least one right",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/at-least-one-right",
+      "path": "intuition/at-least-one-right-at-least-one-right",
+      "first_solved_at": "2026-12-28T15:31:50.859Z",
+      "last_pushed_at": "2026-12-28T15:31:50.859Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
